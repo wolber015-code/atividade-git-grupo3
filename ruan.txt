@@ -1,0 +1,3 @@
+ Nome completo: Ruan
+ Área de interesse: Medicina
+ Linguagem de programação preferida: Python
