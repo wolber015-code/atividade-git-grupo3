@@ -1,5 +1,3 @@
-# atividade-git-grupo3
-Atividade prática de Git e github
 # Atividade de Git e GitHub – Grupo 3
 
 ## Integrantes
